@@ -1,0 +1,1 @@
+utils-lib @ file:///home/kali/chain-of-trust/utils_lib/dist/utils_lib-1.0.0-py3-none-any.whl --hash=sha256:4df025d37fe3fb4474c983d9f779c54651eb676d9446ee496f1aca9891cd645f
